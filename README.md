@@ -304,11 +304,9 @@ See [pkg/addlicense/addlicense.go](pkg/addlicense/addlicense.go) for the full AP
 | Package | Description |
 | :-- | :-- |
 | [GregoireF/addlicense-action](https://github.com/GregoireF/addlicense-action) | GitHub Action — add, check, and remove headers in CI |
-| [GregoireF/addlicense-npm](https://github.com/GregoireF/addlicense-npm) | npm package — `@gregoiref/addlicense` for Node.js projects and CI |
-| [GregoireF/addlicense-winget](https://github.com/GregoireF/addlicense-winget) | WinGet manifests — `winget install GregoireF.addlicense` |
-| [GregoireF/homebrew-tap](https://github.com/GregoireF/homebrew-tap) | Homebrew tap — `brew install GregoireF/tap/addlicense` |
+| [GregoireF/homebrew-tap](https://github.com/GregoireF/homebrew-tap) | Homebrew, Scoop and WinGet — `brew install GregoireF/tap/addlicense`, `winget install GregoireF.addlicense` |
 
-All ecosystem packages are versioned in sync with the core binary and updated automatically on each release.
+Each package follows the core binary's version: it picks up every new release on its own, within 30 minutes.
 
 ---
 

@@ -2,7 +2,7 @@
 
 Tracks the direction of addlicense. Nothing here is a commitment — issues and real-world usage drive priorities.
 
-See the [GitHub Wiki](../../wiki) for architecture decisions, design principles, and detailed contributor guides.
+See the [documentation](docs/README.md) for architecture decisions, design principles, and detailed contributor guides.
 
 ---
 

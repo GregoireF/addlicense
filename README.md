@@ -22,7 +22,7 @@
 addlicense --license MIT .
 ```
 
-No config required for the common case. See the **[Wiki](../../wiki)** for architecture decisions, advanced usage, and contributor guides.
+No config required for the common case. See the **[documentation](docs/README.md)** for architecture decisions, advanced usage, and contributor guides.
 
 ---
 
@@ -147,7 +147,7 @@ addlicense --ignore "dist,vendor,*.gen.go" .
 | `.py` `.sh` `.bash` `.yaml` `.yml` `.tf` `.toml` `.rb` `.nix` `.dockerfile` `.mk` | `# line` |
 | `.sql` `.lua` | `-- line` |
 
-[Request a language](https://github.com/GregoireF/addlicense/issues/new?template=feature_request.md) — adding one takes < 5 minutes (see [Wiki: Adding a Language](../../wiki/Adding-a-Language)).
+[Request a language](https://github.com/GregoireF/addlicense/issues/new?template=feature_request.md) — adding one takes < 5 minutes (see [Add a language](docs/how-to/add-a-language.md)).
 
 ---
 
@@ -189,7 +189,7 @@ ignore:
     args: --check .
 ```
 
-Works on Linux, macOS, and Windows runners (amd64 + arm64). See [Wiki: CI Integration](../../wiki/CI-Integration) for advanced examples.
+Works on Linux, macOS, and Windows runners (amd64 + arm64). See [CI integration](docs/how-to/ci-integration.md) for advanced examples.
 
 **pre-commit** (since v0.4.0 — binary installed automatically)
 
@@ -210,7 +210,7 @@ repos:
       ghcr.io/gregoiref/addlicense:latest --check .
 ```
 
-More examples (GitLab CI, curl install, Makefile, JSON output) → [Wiki: CI Integration](../../wiki/CI-Integration).
+More examples (GitLab CI, curl install, Makefile, JSON output) → [CI integration](docs/how-to/ci-integration.md).
 
 ---
 
@@ -321,7 +321,7 @@ go test -race -coverprofile=coverage.out -coverpkg=./... ./...
 golangci-lint run
 ```
 
-Please follow [Conventional Commits](https://www.conventionalcommits.org/) — enforced by CI. Full guide → [CONTRIBUTING.md](CONTRIBUTING.md) · [Wiki](../../wiki).
+Please follow [Conventional Commits](https://www.conventionalcommits.org/) — enforced by CI. Full guide → [CONTRIBUTING.md](CONTRIBUTING.md) · [Documentation](docs/README.md).
 
 ---
 

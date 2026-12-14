@@ -38,7 +38,7 @@ jobs:
           fi
 
       - name: Install via addlicense-action
-        uses: GregoireF/addlicense-action@61fbe91a04d183154f9e8d7181b2abeeff181116 # v1
+        uses: GregoireF/addlicense-action@55292267885662e29f3517044e2a58a353b1737f # v1
         with:
           version: ${{ steps.ver.outputs.version }}
           args: ''

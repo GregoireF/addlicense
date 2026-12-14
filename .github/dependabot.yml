@@ -1,5 +1,10 @@
 # SPDX-License-Identifier: MIT
 # Copyright 2026 Grégoire Favreau
+#
+# cooldown: a new release waits 7 days before Dependabot proposes it, so a hijacked release
+# is usually caught and yanked before it reaches us (zizmor: dependabot-cooldown).
+# Security updates ignore the cooldown. Minor and patch bumps are grouped per ecosystem; a
+# major bump keeps its own pull request, which auto-merge.yml leaves for a review.
 version: 2
 
 updates:
@@ -10,14 +15,17 @@ updates:
       day: monday
       time: "06:00"
       timezone: "Europe/Paris"
+    cooldown:
+      default-days: 7
+    groups:
+      gomod:
+        update-types: [minor, patch]
     commit-message:
-      prefix: "chore(deps)"
+      prefix: "build"
+      include: scope
     open-pull-requests-limit: 5
     labels:
       - dependencies
-    ignore:
-      - dependency-name: "*"
-        update-types: ["version-update:semver-major"]
 
   - package-ecosystem: github-actions
     directory: "/"
@@ -26,11 +34,27 @@ updates:
       day: monday
       time: "06:00"
       timezone: "Europe/Paris"
+    cooldown:
+      default-days: 7
+    groups:
+      actions:
+        update-types: [minor, patch]
     commit-message:
-      prefix: "chore(ci)"
+      prefix: "ci"
+      include: scope
     open-pull-requests-limit: 5
     labels:
       - dependencies
-    ignore:
-      - dependency-name: "*"
-        update-types: ["version-update:semver-major"]
+
+  # The builder image of the Docker release (Dockerfile), pinned by digest.
+  - package-ecosystem: docker
+    directory: "/"
+    schedule:
+      interval: monthly
+    cooldown:
+      default-days: 7
+    commit-message:
+      prefix: "build"
+      include: scope
+    labels:
+      - dependencies

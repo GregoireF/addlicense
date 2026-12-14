@@ -5,17 +5,20 @@ on:
     tags:
       - "v*"
 
-permissions:
-  contents: read
-  packages: write
+permissions: {}
 
 jobs:
   docker:
     name: Build & push
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      packages: write # push the image to ghcr.io
 
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
 
       - uses: docker/metadata-action@dc802804100637a589fabce1cb79ff13a1411302 # v6.2.0
         id: meta

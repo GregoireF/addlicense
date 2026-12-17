@@ -12,13 +12,15 @@ on:
         required: false
         default: 'v1.0.1'
 
-permissions:
-  contents: read
+permissions: {}
 
 jobs:
   smoke:
     name: Smoke / ${{ matrix.os }}
     runs-on: ${{ matrix.os }}
+    timeout-minutes: 15
+    permissions:
+      contents: read
     strategy:
       fail-fast: false
       matrix:

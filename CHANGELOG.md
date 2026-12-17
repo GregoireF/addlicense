@@ -20,7 +20,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
-## [1.0.1] — 2026-05-25
+## [1.0.1] - 2026-05-25
 
 ### Fixed
 
@@ -32,7 +32,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
-## [1.0.0] — 2026-05-22
+## [1.0.0] - 2026-05-22
 
 ### Added
 
@@ -63,7 +63,7 @@ The `pkg/addlicense` package is now under semantic versioning freeze. Any rename
 
 ---
 
-## [0.9.0] — 2026-05-22
+## [0.9.0] - 2026-05-22
 
 ### Added
 
@@ -97,7 +97,7 @@ The `pkg/addlicense` package is now under semantic versioning freeze. Any rename
 
 ---
 
-## [0.8.0] — 2026-05-22
+## [0.8.0] - 2026-05-22
 
 ### Added
 
@@ -110,7 +110,7 @@ The `pkg/addlicense` package is now under semantic versioning freeze. Any rename
 
 ---
 
-## [0.7.0] — 2026-05-22
+## [0.7.0] - 2026-05-22
 
 ### Fixed
 
@@ -127,7 +127,7 @@ The `pkg/addlicense` package is now under semantic versioning freeze. Any rename
 
 ---
 
-## [0.6.0] — 2026-05-22
+## [0.6.0] - 2026-05-22
 
 ### Added
 
@@ -142,7 +142,7 @@ The `pkg/addlicense` package is now under semantic versioning freeze. Any rename
 
 ---
 
-## [0.5.0] — 2026-05-20
+## [0.5.0] - 2026-05-20
 
 ### Added
 
@@ -157,7 +157,7 @@ The `pkg/addlicense` package is now under semantic versioning freeze. Any rename
 
 ---
 
-## [0.4.0] — 2026-05-20
+## [0.4.0] - 2026-05-20
 
 ### Added
 
@@ -182,7 +182,7 @@ The `pkg/addlicense` package is now under semantic versioning freeze. Any rename
 
 ---
 
-## [0.3.0] — 2026-05-20
+## [0.3.0] - 2026-05-20
 
 ### Added
 
@@ -214,7 +214,7 @@ The `pkg/addlicense` package is now under semantic versioning freeze. Any rename
 
 ---
 
-## [0.2.0] — 2026-05-19
+## [0.2.0] - 2026-05-19
 
 ### Added
 - Extended language support: `.html`, `.vue`, `.svelte` (`<!-- -->`), `.css`, `.scss` (`/* */`), `.proto` (`//`), `.sql` (`--`)
@@ -235,7 +235,7 @@ The `pkg/addlicense` package is now under semantic versioning freeze. Any rename
 
 ---
 
-## [0.1.0] — 2026-05-18
+## [0.1.0] - 2026-05-18
 
 ### Added
 - Initial release

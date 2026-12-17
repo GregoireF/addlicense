@@ -1,6 +1,6 @@
 # addlicense
 
-> Fast, minimal license header manager for monorepos and CI pipelines.
+**Add, check and remove SPDX license headers in source files, for monorepos and CI.**
 
 [![CI](https://github.com/GregoireF/addlicense/actions/workflows/ci.yml/badge.svg)](https://github.com/GregoireF/addlicense/actions/workflows/ci.yml)
 [![codecov](https://codecov.io/gh/GregoireF/addlicense/graph/badge.svg)](https://codecov.io/gh/GregoireF/addlicense)
@@ -9,7 +9,7 @@
 [![Release](https://img.shields.io/github/v/release/GregoireF/addlicense)](https://github.com/GregoireF/addlicense/releases)
 [![Docker](https://img.shields.io/badge/docker-ghcr.io-2496ED?logo=docker&logoColor=white)](https://github.com/GregoireF/addlicense/pkgs/container/addlicense)
 [![pre-commit](https://img.shields.io/badge/pre--commit-enabled-brightgreen?logo=pre-commit&logoColor=white)](https://github.com/pre-commit/pre-commit)
-[![OpenSSF Scorecard](https://api.securityscorecards.dev/projects/github.com/GregoireF/addlicense/badge)](https://securityscorecards.dev/viewer/?uri=github.com/GregoireF/addlicense)
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/GregoireF/addlicense/badge)](https://scorecard.dev/viewer/?uri=github.com/GregoireF/addlicense)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![homebrew](https://img.shields.io/endpoint?url=https://gregoiref.github.io/homebrew-tap/badges/addlicense/homebrew.json)](https://gregoiref.github.io/homebrew-tap/addlicense/)
 [![scoop](https://img.shields.io/endpoint?url=https://gregoiref.github.io/homebrew-tap/badges/addlicense/scoop.json)](https://gregoiref.github.io/homebrew-tap/addlicense/)
@@ -26,7 +26,7 @@ No config required for the common case. See the **[documentation](docs/README.md
 
 ---
 
-## Installation
+## Install
 
 **Homebrew**
 
@@ -71,7 +71,7 @@ addlicense --check .
 # Remove existing headers
 addlicense --remove .
 
-# Replace all headers with a new licence in one pass
+# Replace all headers with a new license in one pass
 addlicense --update --license Apache-2.0 --author "Acme Corp" .
 
 # Preview changes without writing to disk
@@ -133,7 +133,7 @@ addlicense --ignore "dist,vendor,*.gen.go" .
 
 **`--ignore` matching rules:** Each pattern is tested against the relative file path and the basename. `**` doublestar patterns are supported (`**/generated/**`, `docs/**/*.md`). Simple glob patterns (`*.pb.go`) match files at any depth. Plain strings without wildcards also match as substrings (`generated` matches `auto_generated.go`).
 
-**Multi-author with `--update`:** `--update` replaces the entire existing header with the new one. If `--author "Alice, Bob"` is set, the result is two copyright lines for Alice and Bob — the previous author is not preserved. To keep an existing author, include them in the `--author` list.
+**Multi-author with `--update`:** `--update` replaces the entire existing header with the new one. If `--author "Alice, Bob"` is set, the result is 2 copyright lines for Alice and Bob — the previous author is not preserved. To keep an existing author, include them in the `--author` list.
 
 ---
 
@@ -147,7 +147,7 @@ addlicense --ignore "dist,vendor,*.gen.go" .
 | `.py` `.sh` `.bash` `.yaml` `.yml` `.tf` `.toml` `.rb` `.nix` `.dockerfile` `.mk` | `# line` |
 | `.sql` `.lua` | `-- line` |
 
-[Request a language](https://github.com/GregoireF/addlicense/issues/new?template=feature_request.md) — adding one takes < 5 minutes (see [Add a language](docs/how-to/add-a-language.md)).
+[Request a language](https://github.com/GregoireF/addlicense/issues/new?template=2-feature-request.yml) — adding one takes < 5 minutes (see [Add a language](docs/how-to/add-a-language.md)).
 
 ---
 
@@ -196,7 +196,7 @@ Works on Linux, macOS, and Windows runners (amd64 + arm64). See [CI integration]
 ```yaml
 repos:
   - repo: https://github.com/GregoireF/addlicense
-    rev: v0.4.0
+    rev: v1.0.1
     hooks:
       - id: addlicense-check
 ```
@@ -240,7 +240,7 @@ go test -bench=. -benchtime=3s ./internal/injector/ # injector micro-benchmarks
 
 ## SBOM / EU Cyber Resilience Act (since v1.0.0)
 
-`--sbom <file>` generates a minimal [SPDX 2.3](https://spdx.github.io/spdx-spec/v2.3/) tag-value document from the existing licence headers in your codebase. No files are modified.
+`--sbom <file>` generates a minimal [SPDX 2.3](https://spdx.github.io/spdx-spec/v2.3/) tag-value document from the existing license headers in your codebase. No files are modified.
 
 ```bash
 # Generate sbom.spdx from current header state
@@ -304,7 +304,7 @@ See [pkg/addlicense/addlicense.go](pkg/addlicense/addlicense.go) for the full AP
 | Package | Description |
 | :-- | :-- |
 | [GregoireF/addlicense-action](https://github.com/GregoireF/addlicense-action) | GitHub Action — add, check, and remove headers in CI |
-| [GregoireF/homebrew-tap](https://github.com/GregoireF/homebrew-tap) | Homebrew, Scoop and WinGet — `brew install GregoireF/tap/addlicense`, `winget install GregoireF.addlicense` |
+| [GregoireF/homebrew-tap](https://github.com/GregoireF/homebrew-tap) | Homebrew and Scoop — `brew install gregoiref/tap/gregoiref-addlicense`, `scoop install gregoiref/addlicense` |
 
 Each package follows the core binary's version: it picks up every new release on its own, within 30 minutes.
 

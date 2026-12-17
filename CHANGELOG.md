@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+---
+
+## [1.1.0] - 2026-12-18
+
 ### Changed
 
 - **Homebrew: a formula again, not a cask** — macOS quarantines what a cask installs, and the binaries are not notarized, so the cask could refuse to start. `brew install gregoiref/tap/addlicense` now installs `Formula/addlicense.rb`; users of the cask run `brew uninstall --cask addlicense` first. Scoop is new: `scoop bucket add gregoiref https://github.com/GregoireF/homebrew-tap; scoop install gregoiref/addlicense`.

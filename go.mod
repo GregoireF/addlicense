@@ -2,6 +2,8 @@ module github.com/GregoireF/addlicense
 
 go 1.24
 
+toolchain go1.27.5
+
 require (
 	github.com/bmatcuk/doublestar/v4 v4.10.7
 	github.com/spf13/cobra v1.10.2

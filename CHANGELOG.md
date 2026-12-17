@@ -15,6 +15,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Security
 
+- **Built with Go 1.27.5** — `go.mod` names the toolchain, so releases no longer ship the standard library flaws of the older Go that `go 1.24` alone let setup-go pick.
 - **SLSA build provenance** for every release archive (`gh attestation verify <archive> -R GregoireF/addlicense`).
 
 ---

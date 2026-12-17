@@ -12,12 +12,15 @@ import (
 	"github.com/GregoireF/addlicense/internal/scanner"
 )
 
+// mainGo is the Go file every test tree holds.
+const mainGo = "main.go"
+
 func makeTree(t *testing.T) string {
 	t.Helper()
 	root := t.TempDir()
 
 	files := map[string]string{
-		"main.go":             "package main",
+		mainGo:                "package main",
 		"cmd/cli.go":          "package cmd",
 		"node_modules/lib.js": "module.exports = {}",
 		"vendor/pkg/pkg.go":   "package pkg",
@@ -75,7 +78,7 @@ func TestWalk_FindsGoAndYAML(t *testing.T) {
 func TestWalk_GlobPattern(t *testing.T) {
 	root := t.TempDir()
 	files := map[string]string{
-		"main.go":      "package main",
+		mainGo:         "package main",
 		"model.pb.go":  "// generated",
 		"types.gen.go": "// generated",
 	}
@@ -110,7 +113,7 @@ func TestWalk_InvalidRoot(t *testing.T) {
 
 func TestWalk_SkipsNoExtension(t *testing.T) {
 	root := t.TempDir()
-	for _, name := range []string{"Makefile", "Dockerfile", "main.go"} {
+	for _, name := range []string{"Makefile", "Dockerfile", mainGo} {
 		if err := os.WriteFile(filepath.Join(root, name), []byte("content"), 0o644); err != nil {
 			t.Fatal(err)
 		}
@@ -134,7 +137,7 @@ func TestWalk_SubstringIgnorePattern(t *testing.T) {
 	// This exercises the strings.Contains branch in shouldIgnore.
 	root := t.TempDir()
 	for name, content := range map[string]string{
-		"main.go":           "package main",
+		mainGo:              "package main",
 		"auto_generated.go": "// code gen",
 	} {
 		if err := os.WriteFile(filepath.Join(root, name), []byte(content), 0o644); err != nil {
@@ -199,7 +202,7 @@ func TestWalk_DoubleStar(t *testing.T) {
 	root := t.TempDir()
 
 	tree := map[string]string{
-		"main.go":                  "package main",
+		mainGo:                     "package main",
 		"docs/intro.md":            "# intro",
 		"docs/api/reference.md":    "# ref",
 		"internal/gen/model.pb.go": "// generated",
